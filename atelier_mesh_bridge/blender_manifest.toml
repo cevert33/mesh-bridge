@@ -1,0 +1,12 @@
+schema_version = "1.0.0"
+id = "atelier_mesh_bridge"
+version = "1.2.0"
+name = "Atelier Mesh Bridge"
+tagline = "Exchange polygon meshes with BIU1 files on your computer"
+maintainer = "Martin Plumas"
+type = "add-on"
+tags = ["Import-Export", "Mesh"]
+blender_version_min = "5.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+[permissions]
+files = "Read and write local mesh and scene files selected by the user"

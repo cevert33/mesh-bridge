@@ -1,0 +1,21 @@
+Atelier Mesh Bridge 1.2.0
+Copyright 2026 Martin Plumas
+
+This program is free software. You can redistribute it and/or modify it under the terms of
+the GNU General Public License as published by the Free Software Foundation, either
+version 3 of the License or (at your option) any later version. It is distributed in the
+hope that it will be useful, without any warranty, including the implied warranties of
+merchantability or fitness for a particular purpose. See COPYING for the full terms.
+The scripts, editable workspace files, icons, icon drawing sources and documentation
+are provided under those terms. Modifications for this release on 2026-12-12 include
+standalone file exchange, workspace cleanup and separation of the integration scripts.
+
+The workspace templates were prepared using Blender default settings. The Industry
+Compatible keymap is generated at run time by the user's installation of Blender.
+Its keymap generator is copyright 2019–2023 Blender Authors, GPL-2.0-or-later.
+Blender and its bundled libraries are obtained separately. This package contains
+no editor from another vendor, proprietary engine source or commercial license key.
+Blender is a registered trademark of the Blender Foundation. Autodesk and Maya
+are trademarks or registered trademarks of Autodesk, Inc. Unreal and Unreal Engine
+are trademarks or registered trademarks of Epic Games, Inc. This is an independent
+project. No vendor sponsorship, endorsement or affiliation is claimed.
