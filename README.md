@@ -2,6 +2,8 @@
 
 A Blender add-on for exchanging static meshes with Unreal Engine.
 
+**In development.** Version 1.2.1 supports importing and exporting meshes in Blender. Live editing in Unreal Engine requires the separate Atelier Mesh editor plugin.
+
 [Download](https://github.com/cevert33/mesh-bridge/releases/latest) · [File format](atelier_mesh_bridge/FORMAT.md) · [Report an issue](https://github.com/cevert33/mesh-bridge/issues)
 
 ## Features
@@ -17,7 +19,7 @@ A Blender add-on for exchanging static meshes with Unreal Engine.
 2. In Blender, open **Edit → Preferences → Get Extensions** and choose **Install from Disk** from the menu.
 3. Select the ZIP and enable **Mesh Bridge**.
 
-Tested with Blender 5.2.3 LTS on Windows. The integrated workflow also requires the separate Atelier Mesh editor plugin for Unreal Engine 5.8 on Windows x64. This repository contains only the Blender side. For the 1.2.0 editor plugin, use the [matching connector](https://github.com/cevert33/mesh-bridge/releases/tag/v1.2.0).
+Tested with Blender 5.2.3 LTS and Unreal Engine 5.8 on Windows x64. This repository contains only the Blender add-on. For the 1.2.0 editor plugin, use the [matching connector](https://github.com/cevert33/mesh-bridge/releases/tag/v1.2.0).
 
 ## Usage
 
