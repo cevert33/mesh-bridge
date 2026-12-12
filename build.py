@@ -10,7 +10,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parent
 SOURCE = ROOT / "atelier_mesh_bridge"
 VERSION = tomllib.loads((SOURCE / "blender_manifest.toml").read_text("utf-8"))["version"]
-ZIP = ROOT / "downloads" / f"atelier-mesh-bridge-{VERSION}.zip"
+ZIP = ROOT / "downloads" / f"mesh-bridge-{VERSION}.zip"
 SOURCES = {"COPYING", "NOTICE.txt", "FORMAT.md", "blender_manifest.toml", "__init__.py",
            "atelier_mesh.py", "embedded_blender.py", "mesh_buffer.py", "Empty.blend",
            "Workspace.blend", "maya_layout.py", "maya_controls.py", "maya_bindings.py",

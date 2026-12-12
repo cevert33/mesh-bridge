@@ -1,4 +1,4 @@
-Atelier Mesh Bridge 1.2.0
+Mesh Bridge 1.2.1
 Copyright 2026 Martin Plumas
 
 This program is free software. You can redistribute it and/or modify it under the terms of
@@ -8,7 +8,8 @@ hope that it will be useful, without any warranty, including the implied warrant
 merchantability or fitness for a particular purpose. See COPYING for the full terms.
 The scripts, editable workspace files, icons, icon drawing sources and documentation
 are provided under those terms. Modifications for this release on 2026-12-12 include
-standalone file exchange, workspace cleanup and separation of the integration scripts.
+standalone file exchange, workspace cleanup, separation of the integration scripts
+and the new Mesh Bridge display name. The extension identifier remains unchanged.
 
 The workspace templates were prepared using Blender default settings. The Industry
 Compatible keymap is generated at run time by the user's installation of Blender.

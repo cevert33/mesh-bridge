@@ -44,7 +44,7 @@ def export_pair(obj, manifest):
 
 class ATELIER_OT_import_mesh(bpy.types.Operator, ImportHelper):
     bl_idname = "import_mesh.atelier_biu"
-    bl_label = "Import Atelier Mesh"
+    bl_label = "Import Mesh Bridge"
     bl_options = {"REGISTER", "UNDO"}
     filename_ext = ".json"
     filter_glob: bpy.props.StringProperty(default="*.json", options={"HIDDEN"})
@@ -74,11 +74,11 @@ class ATELIER_OT_export_mesh(bpy.types.Operator, ExportHelper):
 
 
 def menu_import(self, context):
-    self.layout.operator(ATELIER_OT_import_mesh.bl_idname, text="Atelier Mesh (.json + .bin)")
+    self.layout.operator(ATELIER_OT_import_mesh.bl_idname, text="Mesh Bridge (.json + .bin)")
 
 
 def menu_export(self, context):
-    self.layout.operator(ATELIER_OT_export_mesh.bl_idname, text="Atelier Mesh (.json + .bin)")
+    self.layout.operator(ATELIER_OT_export_mesh.bl_idname, text="Mesh Bridge (.json + .bin)")
 
 
 def register():

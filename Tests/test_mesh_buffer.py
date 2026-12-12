@@ -15,7 +15,7 @@ def main():
     if not bpy.app.background:
         raise RuntimeError("Run as a background Blender test only.")
     api = runpy.run_path(str(Path(__file__).resolve().parents[1] / "atelier_mesh_bridge" / "mesh_buffer.py"))
-    with tempfile.TemporaryDirectory(prefix="Atelier Mesh-") as directory:
+    with tempfile.TemporaryDirectory(prefix="MeshBridge-") as directory:
         path = Path(directory) / "mesh.bin"
         manifest = path.with_suffix(".json")
 
@@ -83,7 +83,7 @@ def main():
             except ValueError:
                 continue
             raise AssertionError("Invalid buffer accepted")
-    print("Atelier Mesh mesh transfer PASS")
+    print("Mesh Bridge mesh transfer PASS")
 
 
 if __name__ == "__main__":
